@@ -1,5 +1,8 @@
 # A visible, numbered mark inside neural-network weights
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25814037.svg)](https://doi.org/10.5281/zenodo.25814037)
+Paper: *Neural network branding*, DOI [10.5281/zenodo.25814037](https://doi.org/10.5281/zenodo.25814037)
+
 This repository shows a simple way to draw a **readable logo and write a label number inside the weights** of a
 neural network, and to train in an **identifier, like a UUID, that follows the network through fine-tuning**. The visible mark
 survives what usually happens to a model that is shared in good faith: ordinary fine-tuning by someone else, re-ordering
